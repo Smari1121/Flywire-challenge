@@ -1,0 +1,16 @@
+FlyWire Circuit Validation Certificate
+========================================
+Solution file: trial_result.csv
+N = 3158
+Datasets: ['banc_626_edge_list.csv', 'fafb_783_edge_list.csv', 'mcns_0.9_edge_list.csv']
+
+Unique nodes: PASS
+  A: 3158/3158, B: 3158/3158, C: 3158/3158
+Adjacency mismatches: 0
+  Result: PASS
+Edge counts: A=3180 B=3180 C=3180
+  Result: PASS
+Weak connectivity: A=True(1) B=True(1) C=True(1)
+  Result: PASS
+
+OVERALL: PASS
